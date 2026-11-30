@@ -3,15 +3,28 @@
     "name": "RedScale Interactive",
     "tagline": "Two cousins making games we’d want to play.",
     "intro": "We’re an independent studio making games with strange ideas and a lot of replay value. Our first, One More Delivery, is in development.",
-    "email": "hello@example.com",
+    "email": "redscaleinteractive@gmail.com",
     "wishlist": "",
-    "socials": { "discord": "", "steam": "", "youtube": "", "instagram": "", "tiktok": "", "x": "" }
+    "socials": {
+      "discord": "discord.gg/3J8rFQWSgz",
+      "steam": "",
+      "youtube": "",
+      "instagram": "https://www.instagram.com/redscale_interactive/",
+      "tiktok": "",
+      "x": "https://x.com/RedScaleInt"
+    }
   },
   "about": {
     "text": "RedScale is two cousins who grew up playing games together and now make them together.\n\nWe like strong ideas, games that hold up on the fifth run as much as the first, and anything that’s better with a friend next to you. We’re small and independent, and we’d rather show you a game than describe it.",
     "team": [
-      { "name": "Cousin One", "role": "Replace with real name and role" },
-      { "name": "Cousin Two", "role": "Replace with real name and role" }
+      {
+        "name": "Cousin One",
+        "role": "Jack | Lead Production & Design Manager"
+      },
+      {
+        "name": "Cousin Two",
+        "role": "Thomas | Lead Programmer & Engineer"
+      }
     ]
   },
   "games": [
@@ -23,12 +36,30 @@
       "description": "A cooperative game where players operate an elevator inside an infinitely tall building, completing unpredictable deliveries across increasingly strange and dangerous floors.",
       "platforms": "PC (Steam)",
       "release": "To be announced",
-      "features": ["Cooperative elevator operation", "Unpredictable deliveries", "Increasingly strange and dangerous floors"],
+      "features": [
+        "Cooperative elevator operation",
+        "Unpredictable deliveries",
+        "Increasingly strange and dangerous floors"
+      ],
       "art": ""
     }
   ],
-  "categories": ["Development Updates", "Announcements", "Behind the Scenes", "Patch Notes", "Community Updates"],
+  "categories": [
+    "Development Updates",
+    "Announcements",
+    "Behind the Scenes",
+    "Patch Notes",
+    "Community Updates"
+  ],
   "posts": [
-    { "id": "welcome", "date": "2026-01-01", "cat": "Announcements", "title": "Sample post: hello from RedScale", "excerpt": "Replace this with your first announcement.", "body": "This is a sample post.\n\nEdit or delete it from the admin page.", "image": "" }
+    {
+      "id": "welcome",
+      "date": "2026-01-01",
+      "cat": "Announcements",
+      "title": "Sample post: hello from RedScale",
+      "excerpt": "Replace this with your first announcement.",
+      "body": "This is a sample post.\n\nEdit or delete it from the admin page.",
+      "image": ""
+    }
   ]
 }
