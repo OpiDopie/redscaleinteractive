@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex">
+<title>Admin – RedScale Interactive</title>
+<link rel="stylesheet" href="style.css">
+<style>
+body{padding:1.5rem}.ad{max-width:820px;margin:0 auto}.ad h1{font-size:2rem;max-width:none}
+.tabs{display:flex;gap:.4rem;flex-wrap:wrap;margin:1rem 0}.tabs button,.mini{background:none;border:1px solid #3a3a3a;color:var(--tx);padding:.4rem .9rem;font:inherit;cursor:pointer;border-radius:2px}
+.tabs button[aria-pressed=true]{border-color:var(--red)}
+.box{border:1px solid var(--line);padding:1rem;margin:0 0 1rem;display:grid;gap:.8rem;background:var(--bg2)}
+.bar{position:sticky;top:0;background:var(--bg);padding:.8rem 0;display:flex;gap:.8rem;align-items:center;flex-wrap:wrap;border-bottom:1px solid var(--line);z-index:5}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}.ad p.h{color:var(--mute);margin:0;font-size:.9rem}
+.imgf{display:flex;gap:.5rem}.danger{border-color:var(--deep)}
+@media(max-width:600px){.g2{grid-template-columns:1fr}}
+</style></head><body><div class="ad">
+<h1>Site admin</h1>
+<section id="login" class="box">
+  <p class="h">Changes are saved straight to your GitHub repo as <b>content.json</b> (no database). Create a fine-grained token at GitHub &gt; Settings &gt; Developer settings, limited to this repo with Contents: read and write. It stays in this browser only.</p>
+  <label>Repository (owner/name)<input id="repo" placeholder="yourname/redscale-site"></label>
+  <div class="g2"><label>Branch<input id="branch" value="main"></label><label>Token<input id="token" type="password" autocomplete="off"></label></div>
+  <button class="btn" id="connect">Connect and load</button><p id="loginNote" role="status" class="h"></p>
+</section>
+<section id="editor" hidden>
+  <div class="bar"><button class="btn" id="save">Save to GitHub</button><button class="mini" id="backup">Download backup</button><button class="mini" id="logout">Disconnect</button><span id="status" role="status" class="h"></span></div>
+  <div class="tabs" id="tabs"></div><div id="panel"></div>
+</section></div>
+<script src="admin.js"></script></body></html>
